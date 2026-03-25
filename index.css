@@ -277,6 +277,7 @@ header .search-bar-container label:hover{
     position: relative;
     top: 10rem;
 }
+
 .home .controls .vid-btn{
     height: 2rem;
     width: 2rem;
@@ -338,9 +339,55 @@ header .search-bar-container label:hover{
     gap: 2rem;
 }
 
-.packages .box-container .box{
+/* .packages .box-container .box{
     flex: 1 1 30rem;
+    border-radius: .5rem;
+    overflow: hidden;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .1);
+} */
+
+.packages .box-container .box{
+    height: 25rem;
+    width: 100%;
+    object-fit: cover;
 }
+
+.packages .box-container .box-content{
+    padding: 2rem;
+}
+
+.packages .box-container .box-content h3{
+    font-size: 2rem;
+    color: #333;
+}
+
+.packages .box-container .box-content h3 i{
+    color: var(--orange);
+}
+
+.packages .box-container .box-content p{
+    font-size: 1.7rem;
+    color: #666;
+    padding: 1rem 0;
+}
+
+.packages .box-container .box-content .stars i{
+    font-size: 1.7rem;
+    color: var(--orange);
+}
+
+.packages .box-container .box-content .price{
+    font-size: 2rem;
+    color: #333;
+    padding-top: 1rem;
+}
+
+.packages .box-container .box-content .price span{
+    font-size: 1.5rem;
+    color: #666;
+    text-decoration: line-through;
+}
+
 
 
 
