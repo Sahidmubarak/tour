@@ -339,7 +339,7 @@ header .search-bar-container label:hover{
 }
 
 .packages .box-container .box{
-    /* flex: ; */
+    flex: 1 1 30rem;
 }
 
 
